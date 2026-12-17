@@ -44,7 +44,7 @@ export default function App() {
             return {
               product,
               qty: typeof entry.qty === 'number' && entry.qty > 0 ? entry.qty : 1,
-              selectedColor: entry.selectedColor,
+              selectedColor: entry.selectedColor ?? product.colors[0]?.name,
             };
           },
         )
@@ -109,32 +109,41 @@ export default function App() {
   };
 
   const handleAddToCart = (product: Product, selectedColor?: string) => {
+    const color = selectedColor ?? product.colors[0]?.name;
     setCart((prev) => {
-      const existing = prev.find((item) => item.product.id === product.id);
+      const existing = prev.find(
+        (item) => item.product.id === product.id && item.selectedColor === color,
+      );
       if (existing) {
         return prev.map((item) =>
-          item.product.id === product.id
-            ? { ...item, qty: item.qty + 1, selectedColor: selectedColor ?? item.selectedColor }
+          item.product.id === product.id && item.selectedColor === color
+            ? { ...item, qty: item.qty + 1 }
             : item,
         );
       }
-      return [...prev, { product, qty: 1, selectedColor: selectedColor ?? product.colors[0]?.name }];
+      return [...prev, { product, qty: 1, selectedColor: color }];
     });
     setIsCartOpen(true);
   };
 
-  const handleUpdateQty = (productId: number, delta: number) => {
+  const handleUpdateQty = (productId: number, selectedColor: string | undefined, delta: number) => {
     setCart((prev) =>
       prev
         .map((item) =>
-          item.product.id === productId ? { ...item, qty: item.qty + delta } : item,
+          item.product.id === productId && item.selectedColor === selectedColor
+            ? { ...item, qty: item.qty + delta }
+            : item,
         )
         .filter((item) => item.qty > 0),
     );
   };
 
-  const handleRemoveItem = (productId: number) => {
-    setCart((prev) => prev.filter((item) => item.product.id !== productId));
+  const handleRemoveItem = (productId: number, selectedColor: string | undefined) => {
+    setCart((prev) =>
+      prev.filter(
+        (item) => item.product.id !== productId || item.selectedColor !== selectedColor,
+      ),
+    );
   };
 
   const handleClearCart = () => {
