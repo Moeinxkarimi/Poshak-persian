@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { PRODUCTS, type Product } from '../data/catalog';
-import { formatPrice, toPersianDigits } from '../utils/persian';
+import { formatPrice, normalizePersianText, toPersianDigits } from '../utils/persian';
 import { ProductVisual } from './ProductVisual';
 
 interface HeaderProps {
@@ -29,11 +29,12 @@ export const Header: React.FC<HeaderProps> = ({
   const searchContainerRef = useRef<HTMLDivElement>(null);
 
   const trimmedQuery = searchQuery.trim();
-  const matchedProducts = trimmedQuery
+  const normalizedQuery = normalizePersianText(trimmedQuery);
+  const matchedProducts = normalizedQuery
     ? PRODUCTS.filter(
         (p) =>
-          p.title.toLowerCase().includes(trimmedQuery.toLowerCase()) ||
-          p.brand.toLowerCase().includes(trimmedQuery.toLowerCase()),
+          normalizePersianText(p.title).includes(normalizedQuery) ||
+          normalizePersianText(p.brand).includes(normalizedQuery),
       )
     : [];
 
