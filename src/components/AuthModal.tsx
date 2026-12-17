@@ -124,6 +124,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                 value={phoneInput}
                 onChange={(e) => setPhoneInput(e.target.value)}
                 placeholder="09123456789"
+                pattern="[0-9۰-۹٠-٩]{11}"
+                title="شماره موبایل باید ۱۱ رقم باشد"
                 className="w-full bg-surface-container-low border border-outline-variant/60 rounded-xl px-3 py-2.5 text-[14px] text-right focus:outline-none focus:ring-2 focus:ring-primary/30"
               />
             </div>
