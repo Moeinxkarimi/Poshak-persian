@@ -21,10 +21,18 @@ const CART_STORAGE_KEY = 'novakala_cart';
 const CITY_STORAGE_KEY = 'novakala_city';
 const USER_STORAGE_KEY = 'novakala_user';
 
+function readStorage(key: string): string | null {
+  try {
+    return window.localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
 export default function App() {
   const [cart, setCart] = useState<CartItem[]>(() => {
     try {
-      const saved = localStorage.getItem(CART_STORAGE_KEY);
+      const saved = readStorage(CART_STORAGE_KEY);
       if (!saved) return [];
       const parsed = JSON.parse(saved);
       if (!Array.isArray(parsed)) return [];
@@ -43,7 +51,10 @@ export default function App() {
             if (!product) return null;
             return {
               product,
-              qty: typeof entry.qty === 'number' && entry.qty > 0 ? entry.qty : 1,
+              qty:
+                typeof entry.qty === 'number' && Number.isFinite(entry.qty) && entry.qty > 0
+                  ? Math.floor(entry.qty)
+                  : 1,
               selectedColor: entry.selectedColor ?? product.colors[0]?.name,
             };
           },
@@ -55,11 +66,11 @@ export default function App() {
   });
 
   const [selectedCity, setSelectedCity] = useState<string>(() => {
-    return localStorage.getItem(CITY_STORAGE_KEY) || '';
+    return readStorage(CITY_STORAGE_KEY) || '';
   });
 
   const [userName, setUserName] = useState<string | null>(() => {
-    return localStorage.getItem(USER_STORAGE_KEY);
+    return readStorage(USER_STORAGE_KEY);
   });
 
   const [activeCategory, setActiveCategory] = useState<CategoryKey>('all');
