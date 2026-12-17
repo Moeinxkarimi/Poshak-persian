@@ -71,7 +71,7 @@ export const PromoBanners: React.FC<PromoBannersProps> = ({ onSelectCategory }) 
           className="relative h-36 rounded-xl overflow-hidden group block text-right cursor-pointer"
         >
           <BannerVisual
-            imageSrc="/src/assets/images/product_smartwatch_1797491419945.jpg"
+            imageSrc={`${import.meta.env.BASE_URL}src/assets/images/product_smartwatch_1797491419945.jpg`}
             alt="ساعت‌های هوشمند مدرن"
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
           />
