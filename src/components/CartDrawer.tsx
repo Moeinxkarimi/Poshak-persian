@@ -226,7 +226,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="09123456789"
-                  pattern="[0-9۰-۹٠-٩]{11}"
+                  pattern="09[0-9۰-۹٠-٩]{9}"
                   title="شماره موبایل باید ۱۱ رقم و با ۰۹ شروع شود"
                   className="w-full bg-surface-container-low border border-outline-variant/60 rounded-xl px-3 py-2.5 text-[14px] text-right focus:outline-none focus:ring-2 focus:ring-primary/30"
                 />
