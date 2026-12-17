@@ -149,7 +149,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 4,
     title: 'اسپرسوساز دلونگی مدل EC685 با بدنه استیل',
-    brand: 'بوش',
+    brand: 'دلونگی',
     price: 12400000,
     oldPrice: 14000000,
     discount: 11,
@@ -235,7 +235,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 7,
     title: 'سرخ‌کن بدون روغن فیلیپس مدل HD9270 ظرفیت ۶.۲ لیتر',
-    brand: 'ال‌جی',
+    brand: 'فیلیپس',
     price: 9800000,
     oldPrice: 11200000,
     discount: 13,
@@ -400,8 +400,8 @@ export const BRANDS: BrandItem[] = [
   { id: 'اپل', name: 'اپل', tagline: 'مک‌بوک و ایرپاد' },
   { id: 'شیائومی', name: 'شیائومی', tagline: 'خانه هوشمند' },
   { id: 'سونی', name: 'سونی', tagline: 'صوتی و گیمینگ' },
-  { id: 'ال‌جی', name: 'ال‌جی', tagline: 'لوازم خانگی' },
-  { id: 'بوش', name: 'بوش', tagline: 'آشپزخانه حرفه‌ای' },
+  { id: 'دلونگی', name: 'دلونگی', tagline: 'قهوه‌ساز و اسپرسوساز' },
+  { id: 'فیلیپس', name: 'فیلیپس', tagline: 'لوازم خانگی و دیجیتال' },
   { id: 'نایکی', name: 'نایکی', tagline: 'ورزش و استایل' },
 ];
 
