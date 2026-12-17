@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>نواکالا | فروشگاه اینترنتی</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "background": "#f9f9fa",
+            "tertiary": "#006954",
+            "on-tertiary-fixed-variant": "#005140",
+            "on-error": "#ffffff",
+            "surface": "#f9f9fa",
+            "on-primary-fixed": "#400009",
+            "on-tertiary-fixed": "#002018",
+            "on-secondary-fixed": "#151740",
+            "surface-tint": "#bd0930",
+            "secondary-fixed": "#e1e0ff",
+            "primary": "#ba042e",
+            "tertiary-fixed-dim": "#6adaba",
+            "surface-container-highest": "#e2e2e3",
+            "surface-variant": "#e2e2e3",
+            "on-surface": "#1a1c1d",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed": "#87f7d6",
+            "primary-fixed-dim": "#ffb3b3",
+            "secondary": "#595b87",
+            "on-primary-fixed-variant": "#920021",
+            "surface-container-high": "#e8e8e9",
+            "on-primary": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-surface-variant": "#5b4040",
+            "tertiary-container": "#00846b",
+            "inverse-surface": "#2f3132",
+            "surface-dim": "#dadadb",
+            "surface-container-low": "#f3f3f4",
+            "surface-bright": "#f9f9fa",
+            "inverse-primary": "#ffb3b3",
+            "error": "#ba1a1a",
+            "outline-variant": "#e4bdbd",
+            "on-secondary-container": "#525480",
+            "primary-fixed": "#ffdad9",
+            "primary-container": "#de2b43",
+            "on-primary-container": "#fffbff",
+            "surface-container": "#eeeeef",
+            "on-background": "#1a1c1d",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "outline": "#906f6f",
+            "secondary-container": "#cacbfe",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#f5fff9",
+            "inverse-on-surface": "#f1f1f2",
+            "on-secondary-fixed-variant": "#41436e",
+            "secondary-fixed-dim": "#c1c2f5"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "margin": "1.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "title-md": ["Vazirmatn"],
+            "label-lg": ["Vazirmatn"],
+            "label-sm": ["Vazirmatn"],
+            "headline-sm": ["Vazirmatn"],
+            "label-md": ["Vazirmatn"],
+            "display-lg": ["Vazirmatn"],
+            "body-md": ["Vazirmatn"],
+            "title-lg": ["Vazirmatn"],
+            "display-lg-mobile": ["Vazirmatn"],
+            "body-lg": ["Vazirmatn"],
+            "headline-lg": ["Vazirmatn"],
+            "body-sm": ["Vazirmatn"],
+            "headline-md": ["Vazirmatn"]
+          },
+          "fontSize": {
+            "title-md": ["14px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "16px", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "18px", "fontWeight": "600" }],
+            "display-lg": ["36px", { "lineHeight": "52px", "fontWeight": "800" }],
+            "body-md": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-lg": ["16px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "display-lg-mobile": ["28px", { "lineHeight": "40px", "fontWeight": "800" }],
+            "body-lg": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-lg": ["28px", { "lineHeight": "42px", "fontWeight": "700" }],
+            "body-sm": ["12px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["22px", { "lineHeight": "34px", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container-lowest shadow-md">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-6 flex flex-col">
+<!-- Upper Header Row -->
+<div class="flex items-center justify-between gap-4 py-3">
+<!-- Brand & Search -->
+<div class="flex items-center gap-4 md:gap-6 flex-1">
+<a class="text-headline-md font-headline-md font-extrabold text-primary tracking-tight shrink-0" href="#">نواکالا</a>
+<!-- Search Bar with Live Dropdown -->
+<div class="relative flex-1 max-w-2xl">
+<div class="flex items-center bg-surface-container-low rounded-xl px-3 py-2 focus-within:ring-2 focus-within:ring-primary/30 transition-all">
+<span class="material-symbols-outlined text-on-surface-variant ml-2">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant p-0" id="search-input" placeholder="جستجو در نواکالا..." type="text"/>
+<button class="hidden text-on-surface-variant hover:text-primary" id="clear-search">
+<span class="material-symbols-outlined text-title-lg">close</span>
+</button>
+</div>
+<!-- Live Search Suggestions Dropdown -->
+<div class="hidden absolute top-full right-0 left-0 mt-2 bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/40 z-50 overflow-hidden" id="search-dropdown">
+<div class="p-3 bg-surface-container-low text-label-md font-label-md text-on-surface-variant">پیشنهادهای جستجو</div>
+<ul class="divide-y divide-outline-variant/30 max-h-72 overflow-y-auto" id="search-results"></ul>
+</div>
+</div>
+</div>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-2 md:gap-4 shrink-0">
+<button class="hidden md:flex items-center gap-1.5 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 px-2 py-1.5 rounded-lg hover:bg-surface-container-low">
+<span class="material-symbols-outlined text-title-lg">location_on</span>
+<span>انتخاب شهر</span>
+</button>
+<button class="hidden sm:flex items-center gap-2 border border-outline-variant rounded-xl px-3 py-2 text-label-lg font-label-lg text-on-surface hover:border-primary hover:text-primary transition-colors duration-200">
+<span class="material-symbols-outlined text-title-lg">login</span>
+<span>ورود | ثبت‌نام</span>
+</button>
+<button class="relative p-2 rounded-xl hover:bg-surface-container-low text-on-surface hover:text-primary transition-colors duration-200 active:scale-95" id="cart-open-btn">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="hidden absolute -top-1 -left-1 bg-primary-container text-on-primary-container text-label-sm font-label-sm min-w-[20px] h-5 px-1 rounded-full flex items-center justify-center" id="cart-badge">۰</span>
+</button>
+</div>
+</div>
+<!-- Lower Navigation Row (Desktop Only) -->
+<nav class="hidden md:flex items-center justify-between py-2.5">
+<ul class="flex items-center gap-6 text-label-lg font-label-lg">
+<li>
+<a class="flex items-center gap-1.5 text-primary font-bold pb-1 hover:text-primary transition-colors duration-200" href="#categories">
+<span class="material-symbols-outlined text-title-lg">menu</span>
+<span>دسته‌بندی کالاها</span>
+</a>
+</li>
+<li>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 pb-1" href="#special-offers">شگفت‌انگیزها</a>
+</li>
+<li>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 pb-1" href="#supermarket">سوپرمارکت</a>
+</li>
+<li>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 pb-1" href="#bestsellers">پرفروش‌ترین‌ها</a>
+</li>
+<li>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 pb-1" href="#popular-products">تخفیف‌ها و پیشنهادها</a>
+</li>
+</ul>
+<div class="flex items-center gap-1.5 text-label-md font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary text-title-lg">verified</span>
+<span>ارسال رایگان برای سفارش‌های بالای ۵۰۰ هزار تومان</span>
+</div>
+</nav>
+</div>
+</header>
+<!-- Main Content -->
+<main class="w-full max-w-7xl mx-auto px-4 md:px-6 py-6 space-y-8 pb-24 md:pb-12">
+<!-- Section A: Main Hero Slider -->
+<section aria-label="بنرهای تبلیغاتی" class="relative w-full h-56 sm:h-72 md:h-96 rounded-xl overflow-hidden shadow-sm group">
+<div class="flex w-full h-full transition-transform duration-500 ease-out" id="hero-slides">
+<!-- Slide 1 -->
+<div class="w-full h-full shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A vibrant modern Persian e-commerce promotional banner featuring sleek flagship smartphones, wireless earbuds, and a smartwatch arranged on a clean minimalist white pedestal with subtle crimson red geometric accents, bright studio lighting, high-key light-mode aesthetic, crisp commercial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1OtX0NWkNyWIxMumgSL8olJNM-RI9GG_HKSYo-BIt6nDUCsoE7rfK5La8kX-lsNyThkpKbjfmbs-JY5gvGMQ8A_8WsYPwwF466IUdm3QFYgP7kIdPdA9Nm1RJxSHDUPRt9hvBokmbBZTIZ9aDW0O9csiB0SXfS4eY30_Mpngu1fVeCL655IZ4s8VC4iFHBTVXT2BzZVASp6gDGZif4P9dP39x7FOUaK6h-4hUY2kt"/>
+<div class="absolute inset-0 bg-gradient-to-l from-on-surface/75 via-on-surface/30 to-transparent flex flex-col justify-center p-6 md:p-12 text-on-primary">
+<span class="inline-block bg-primary-container text-on-primary-container text-label-md font-label-md px-3 py-1 rounded-full w-fit mb-3">فروش ویژه تابستانه</span>
+<h1 class="text-headline-md md:text-display-lg font-headline-md md:font-display-lg mb-2">جشنواره بزرگ تکنولوژی نواکالا</h1>
+<p class="text-body-md md:text-body-lg font-body-md md:font-body-lg opacity-90 max-w-md mb-5">تا ۴۰ درصد تخفیف ویژه روی جدیدترین گوشی‌های هوشمند و گجت‌های دیجیتال</p>
+<a class="bg-primary-container hover:bg-primary text-on-primary-container text-label-lg font-label-lg px-6 py-2.5 rounded-xl w-fit transition-colors" href="#special-offers">مشاهده پیشنهادها</a>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="w-full h-full shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A bright, minimalist modern kitchen interior showcasing sleek stainless steel espresso machine, blender, and smart home appliances on a white marble countertop, warm natural sunlight, clean light-mode commercial lifestyle photography with subtle red accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOeuZC9rx4VJBzEyjanI8dCEjFNf3EASaIECn74-OUXu349PLytPlkwiZ6uQ25MVLrzc7gzdpTfzUQTSEPDYyJhnvMSkyhNAD1tFwsakNHZycszADy2jkUsD6wS9lmzMkFd2F44b7txMNNp45pwmQ-15_QhH_DZMN3BYGTqL1Nvm5BBSaYSTKV7TDIFEdHoAxtmVErYvKD-aNvA1fv_okfTQzRGb_NgXdXceAfqSHF"/>
+<div class="absolute inset-0 bg-gradient-to-l from-on-surface/75 via-on-surface/30 to-transparent flex flex-col justify-center p-6 md:p-12 text-on-primary">
+<span class="inline-block bg-tertiary text-on-tertiary text-label-md font-label-md px-3 py-1 rounded-full w-fit mb-3">خانه و آشپزخانه</span>
+<h2 class="text-headline-md md:text-display-lg font-headline-md md:font-display-lg mb-2">نوسازی آشپزخانه با برندهای برتر</h2>
+<p class="text-body-md md:text-body-lg font-body-md md:font-body-lg opacity-90 max-w-md mb-5">ارسال فوری و ضمانت اصالت کالا برای تمام لوازم خانگی برقی</p>
+<a class="bg-primary-container hover:bg-primary text-on-primary-container text-label-lg font-label-lg px-6 py-2.5 rounded-xl w-fit transition-colors" href="#home-appliances">خرید آنلاین</a>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="w-full h-full shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A stylish minimalist fashion and lifestyle flat-lay featuring modern sneakers, leather backpack, sunglasses, and wristwatch on a clean light gray studio surface, soft diffused lighting, high-end e-commerce editorial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTRfubdu8VJVNdCPMYbAj8FibkeAtwJc5XCxmw-7u_pW6poRroXTqcZrYlwXmdSlXj9r0Sqn2z32-9k1O72gPDkSlrn7A7QFRG7S5_bJsbpEd7RBE9Q-UiZa8Ncwk-mK9J-P_ZWCaoiWI2ss2mAzrlyZAuJwI3gYsUwhqlR9B75__tCNl7tkP7Jn0z9jv5-fD17mA5LKo_3tTtTRrBnbqx7yIK30dPp11qgwnKdQpd"/>
+<div class="absolute inset-0 bg-gradient-to-l from-on-surface/75 via-on-surface/30 to-transparent flex flex-col justify-center p-6 md:p-12 text-on-primary">
+<span class="inline-block bg-secondary text-on-secondary text-label-md font-label-md px-3 py-1 rounded-full w-fit mb-3">مد و پوشاک</span>
+<h2 class="text-headline-md md:text-display-lg font-headline-md md:font-display-lg mb-2">کالکشن جدید استایل روزمره</h2>
+<p class="text-body-md md:text-body-lg font-body-md md:font-body-lg opacity-90 max-w-md mb-5">تنوع بی‌نظیر پوشاک، کیف و کفش از برندهای معتبر داخلی و خارجی</p>
+<a class="bg-primary-container hover:bg-primary text-on-primary-container text-label-lg font-label-lg px-6 py-2.5 rounded-xl w-fit transition-colors" href="#popular-products">کشف استایل جدید</a>
+</div>
+</div>
+</div>
+<!-- Prev/Next Buttons -->
+<button aria-label="اسلاید قبلی" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface-container-lowest/90 text-on-surface hover:text-primary shadow-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity" id="hero-prev">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<button aria-label="اسلاید بعدی" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-surface-container-lowest/90 text-on-surface hover:text-primary shadow-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity" id="hero-next">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<!-- Pagination Dots -->
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-2" id="hero-dots">
+<button class="w-6 h-2 rounded-full bg-surface-container-lowest transition-all" data-slide="0"></button>
+<button class="w-2 h-2 rounded-full bg-surface-container-lowest/50 transition-all" data-slide="1"></button>
+<button class="w-2 h-2 rounded-full bg-surface-container-lowest/50 transition-all" data-slide="2"></button>
+</div>
+</section>
+<!-- Section B: Circular Category Shortcuts -->
+<section class="bg-surface-container-lowest rounded-xl p-4 md:p-6 border border-outline-variant/30" id="categories">
+<div class="grid grid-cols-4 md:grid-cols-8 gap-4">
+<a class="flex flex-col items-center gap-2 group" href="#digital-category">
+<div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-primary-fixed/50 text-primary flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-headline-md">smartphone</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface text-center">موبایل</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#digital-category">
+<div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-secondary-fixed/60 text-secondary flex items-center justify-center group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined text-headline-md">laptop_mac</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface text-center">کالای دیجیتال</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#popular-products">
+<div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-primary-fixed/50 text-primary flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-headline-md">checkroom</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface text-center">مد و پوشاک</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#home-appliances">
+<div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-tertiary-fixed/50 text-tertiary flex items-center justify-center group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">
+<span class="material-symbols-outlined text-headline-md">kitchen</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface text-center">خانه و آشپزخانه</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#popular-products">
+<div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-primary-fixed/50 text-primary flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-headline-md">spa</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface text-center">زیبایی و سلامت</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#popular-products">
+<div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-secondary-fixed/60 text-secondary flex items-center justify-center group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined text-headline-md">hiking</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface text-center">ورزش و سفر</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#popular-products">
+<div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-tertiary-fixed/50 text-tertiary flex items-center justify-center group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">
+<span class="material-symbols-outlined text-headline-md">menu_book</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface text-center">کتاب و لوازم‌تحریر</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#supermarket">
+<div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-primary-fixed/50 text-primary flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined text-headline-md">local_grocery_store</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface text-center">سوپرمارکت</span>
+</a>
+</div>
+</section>
+<!-- Section C: Special Offers ("پیشنهاد شگفت‌انگیز") -->
+<section class="bg-primary-container rounded-xl p-4 md:p-6 text-on-primary-container" id="special-offers">
+<div class="flex flex-col lg:flex-row gap-6 items-stretch">
+<!-- Right Info & Countdown -->
+<div class="lg:w-48 shrink-0 flex flex-row lg:flex-col items-center justify-between lg:justify-center text-center gap-4 py-2">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-display-lg mb-1">bolt</span>
+<h2 class="text-headline-md font-headline-md font-extrabold leading-tight">پیشنهاد شگفت‌انگیز</h2>
+</div>
+<!-- Live Countdown Timer -->
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/20 px-3 py-2 rounded-xl text-title-md font-title-md" dir="ltr">
+<span class="bg-surface-container-lowest text-primary px-2 py-0.5 rounded-lg" id="timer-hours">۰۸</span>
+<span>:</span>
+<span class="bg-surface-container-lowest text-primary px-2 py-0.5 rounded-lg" id="timer-minutes">۴۵</span>
+<span>:</span>
+<span class="bg-surface-container-lowest text-primary px-2 py-0.5 rounded-lg" id="timer-seconds">۱۲</span>
+</div>
+<a class="hidden lg:inline-flex items-center gap-1 text-label-lg font-label-lg hover:underline" href="#popular-products">
+<span>مشاهده همه</span>
+<span class="material-symbols-outlined text-title-md">chevron_left</span>
+</a>
+</div>
+<!-- Horizontal Scrollable Product Cards -->
+<div class="flex-1 flex gap-4 overflow-x-auto no-scrollbar pb-2" id="special-offers-list">
+<!-- Populated by JS -->
+</div>
+</div>
+</section>
+<!-- Section D: Popular Products Grid -->
+<section class="space-y-4" id="popular-products">
+<div class="flex items-center justify-between">
+<h2 class="text-headline-sm md:text-headline-md font-headline-sm md:font-headline-md text-on-surface">محبوب‌ترین کالاهای نواکالا</h2>
+<a class="text-label-lg font-label-lg text-primary flex items-center gap-1 hover:underline" href="#bestsellers">
+<span>مشاهده بیشتر</span>
+<span class="material-symbols-outlined text-title-md">chevron_left</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="popular-products-grid">
+<!-- Populated by JS -->
+</div>
+</section>
+<!-- Section E: Promotional Banners (2-col and 4-col) -->
+<section class="space-y-4">
+<!-- 2-Column Banners -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<a class="relative h-44 md:h-52 rounded-xl overflow-hidden group block" href="#digital-category">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Minimalist studio shot of a sleek modern laptop and wireless headphones on a clean white desk with soft shadows, light-mode commercial e-commerce banner." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHefbGggsCCRHzUkdiCqdmmoAAFRl6fNGeCSq0zXUA7jwu7C8-BaKgYRjGxah-LV3kXrosV87qkvMN1mIuhoqXrlFNl55Q_lKAv24_G-sTr-2cCmFYmPny__3aatQhYWPFsuaJU8-qrQEvYm-Pp5p8wFo7VxXp-B-52ZQVeUdmOCAqBwCzxVZA4JQ1rhyY8Z4dAMM5OU1sHLcGMXi0febzQk4lwY0CLhWQd4xG5lHI"/>
+<div class="absolute inset-0 bg-gradient-to-l from-on-surface/70 to-transparent flex flex-col justify-center p-6 text-on-primary">
+<span class="text-label-md font-label-md text-primary-fixed mb-1">لپ‌تاپ و تجهیزات</span>
+<h3 class="text-headline-sm font-headline-sm mb-2">حرفه‌ای‌ترین ابزارهای کار و بازی</h3>
+<span class="text-label-lg font-label-lg underline">خرید با اقساط ویژه</span>
+</div>
+</a>
+<a class="relative h-44 md:h-52 rounded-xl overflow-hidden group block" href="#supermarket" id="supermarket">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Fresh organic groceries, coffee beans, and gourmet snacks arranged neatly in a minimalist modern kitchen setting, bright natural lighting, clean light-mode photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdrp9tQJLOrXgAraN_lyoKLf42R7z4t1OuHqGAfgGhHJSRrMjuWC7sysk-xTjBH7boVl0ulue3ImbJWdxLzUEq_a1oh4Xt5ZimKnKiDbBpbnK_AS39gD9SD1fZLvZjp8u_2R5E_60DP-PtB03PXqMFLwiaWpXPQyb5seNfG9rGZMlsxk847rHACGi-ue6n6Qh4U3MlVEreRr3L_uRnS6DtmyCgFwRRrg8hPSz6mfaW"/>
+<div class="absolute inset-0 bg-gradient-to-l from-tertiary/80 to-transparent flex flex-col justify-center p-6 text-on-tertiary">
+<span class="text-label-md font-label-md text-tertiary-fixed mb-1">سوپرمارکت آنلاین</span>
+<h3 class="text-headline-sm font-headline-sm mb-2">تازه‌ترین محصولات با ارسال ۴۵ دقیقه‌ای</h3>
+<span class="text-label-lg font-label-lg underline">سفارش فوری</span>
+</div>
+</a>
+</div>
+<!-- 4-Column Banners -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+<a class="relative h-36 rounded-xl overflow-hidden group block" href="#popular-products">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Modern smartwatch and fitness tracker on a clean light gray surface, minimalist product photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPJkEe-nxO02Ajx9pnRYOTKrPNu927nQ6Yai4Imb3HzExad5h7Cx4LJfasxgrGeCjJy0lw4GHMxUKYLn7uAoy7YdIVYqPpm2awoZ9RF6s5kIvRF_IkkwhcuwSpGh3WbQ8vgVj7u4Y7RKIzLzVTTEjUiZN49Xo7gbqLqToUS2V_HjaOdocBC63AtRKsblCHl-6URRuj3hzJfpn-Uu6zHWpYU2ax1Nl1QM-gbGE03HyS"/>
+<div class="absolute inset-0 bg-on-surface/45 flex items-end p-4 text-on-primary">
+<span class="text-title-md font-title-md">ساعت‌های هوشمند</span>
+</div>
+</a>
+<a class="relative h-36 rounded-xl overflow-hidden group block" href="#popular-products">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Minimalist skincare serum bottles and cosmetics on a white marble tray, soft studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc1QHDn3LdAI3JQpOTab2hiX3blt98VbqsNSpKWjEerGCoCaCzQyU5pcymfvaYPXhjBybu5ohkdZ6_RbYlBzHfTn8eYnw6-SvkE4hevw638wIk3Z6C3qesRBcq5o0xEjIA1A-t0FLAYQQyLJmUNTnPvwoSs0xqUWy5zHhs0-qJEOSCuPyJVKBWBR7c6Xk8g5gBH5sEMbjOlidGZ6NNPiciqOVVkGGezjqjv6-K7pEI"/>
+<div class="absolute inset-0 bg-on-surface/45 flex items-end p-4 text-on-primary">
+<span class="text-title-md font-title-md">مراقبت از پوست</span>
+</div>
+</a>
+<a class="relative h-36 rounded-xl overflow-hidden group block" href="#popular-products">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Sleek wireless gaming controller and mechanical keyboard on a clean desk, modern commercial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV22jhYwfJPoPUGK8EYYltxg6MuPgyMFD_aqZhrcrU1D5V4Wmh4brHd-OUZqwpU2BcY2P_07VgFHzKXeW62rdzecX1qikRdTkxOgg3Y_Ou94eGnOnYy4S62hRncR399gpZFklYsdtc3000Oyi69JkKsNmmGbIXfNhSvFUNqH69g6ls3lspojP_3vvjsoaRgvKa2fE-9woDuq_pJTBdbx--Zy0eK9WGDPkZoWtsiytJ"/>
+<div class="absolute inset-0 bg-on-surface/45 flex items-end p-4 text-on-primary">
+<span class="text-title-md font-title-md">تجهیزات گیمینگ</span>
+</div>
+</a>
+<a class="relative h-36 rounded-xl overflow-hidden group block" href="#popular-products">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Minimalist running shoes and sports water bottle on a bright studio floor, clean athletic photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1BmoMed9oVVi7E7vKZuL6_HIo9-8AW6PjhZ9kLeesWt_VLSGUtyY1jwXLEPwCwXX82vFKhGpmmXDtWwV11vvzJ5nMqiTqplmdi4nt7g8eKNd9uQHv3J_LQaOxmAFZYQ_J_xxaQhYCflrDxD0cUNIDZZ5Qs6HDma2MKF-XKXzg_tZu-V48BhngqKxpuHA2WrfI5K8i9fyJJE8KaAYj7liTalyM1OlZy9DlnX6L4Za4"/>
+<div class="absolute inset-0 bg-on-surface/45 flex items-end p-4 text-on-primary">
+<span class="text-title-md font-title-md">لوازم ورزشی</span>
+</div>
+</a>
+</div>
+</section>
+<!-- Section F: Popular Brands Carousel -->
+<section class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/30 space-y-4">
+<div class="flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary">workspace_premium</span>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">محبوب‌ترین برندها</h2>
+</div>
+<div class="flex items-center justify-between gap-6 overflow-x-auto no-scrollbar py-2">
+<div class="shrink-0 px-6 py-3 rounded-xl bg-surface-container-low text-title-lg font-title-lg text-on-surface-variant hover:text-primary transition-colors">سامسونگ</div>
+<div class="shrink-0 px-6 py-3 rounded-xl bg-surface-container-low text-title-lg font-title-lg text-on-surface-variant hover:text-primary transition-colors">اپل</div>
+<div class="shrink-0 px-6 py-3 rounded-xl bg-surface-container-low text-title-lg font-title-lg text-on-surface-variant hover:text-primary transition-colors">شیائومی</div>
+<div class="shrink-0 px-6 py-3 rounded-xl bg-surface-container-low text-title-lg font-title-lg text-on-surface-variant hover:text-primary transition-colors">سونی</div>
+<div class="shrink-0 px-6 py-3 rounded-xl bg-surface-container-low text-title-lg font-title-lg text-on-surface-variant hover:text-primary transition-colors">ال‌جی</div>
+<div class="shrink-0 px-6 py-3 rounded-xl bg-surface-container-low text-title-lg font-title-lg text-on-surface-variant hover:text-primary transition-colors">بوش</div>
+<div class="shrink-0 px-6 py-3 rounded-xl bg-surface-container-low text-title-lg font-title-lg text-on-surface-variant hover:text-primary transition-colors">نایکی</div>
+</div>
+</section>
+<!-- Section G: Product Categories Carousels -->
+<section class="bg-surface-container-lowest rounded-xl p-4 md:p-6 border border-outline-variant/30 space-y-4" id="digital-category">
+<div class="flex items-center justify-between">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">موبایل و کالای دیجیتال</h2>
+<a class="text-label-lg font-label-lg text-primary flex items-center gap-1 hover:underline" href="#popular-products">
+<span>مشاهده همه</span>
+<span class="material-symbols-outlined text-title-md">chevron_left</span>
+</a>
+</div>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-2" id="digital-carousel">
+<!-- Populated by JS -->
+</div>
+</section>
+<section class="bg-surface-container-lowest rounded-xl p-4 md:p-6 border border-outline-variant/30 space-y-4" id="home-appliances">
+<div class="flex items-center justify-between">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">لوازم خانگی و آشپزخانه</h2>
+<a class="text-label-lg font-label-lg text-primary flex items-center gap-1 hover:underline" href="#popular-products">
+<span>مشاهده همه</span>
+<span class="material-symbols-outlined text-title-md">chevron_left</span>
+</a>
+</div>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-2" id="home-carousel">
+<!-- Populated by JS -->
+</div>
+</section>
+<!-- Section H: Bestselling Products ("پرفروش‌ترین کالاها") -->
+<section class="bg-surface-container-lowest rounded-xl p-4 md:p-6 border border-outline-variant/30 space-y-4" id="bestsellers">
+<div class="flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary">local_fire_department</span>
+<h2 class="text-headline-sm md:text-headline-md font-headline-sm md:font-headline-md text-on-surface">پرفروش‌ترین کالاها</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="bestsellers-grid">
+<!-- Populated by JS -->
+</div>
+</section>
+</main>
+<!-- Comprehensive Persian Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant text-on-surface">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-6 py-8 space-y-8">
+<!-- Top Row: Logo & Back to Top -->
+<div class="flex items-center justify-between">
+<span class="text-headline-md font-headline-md font-extrabold text-primary">نواکالا</span>
+<button class="flex items-center gap-1.5 border border-outline-variant rounded-xl px-4 py-2 text-label-md font-label-md text-on-surface-variant hover:text-primary hover:border-primary transition-colors" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span>بازگشت به بالا</span>
+<span class="material-symbols-outlined text-title-md">keyboard_arrow_up</span>
+</button>
+</div>
+<!-- Links & Newsletter -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div>
+<h3 class="text-title-md font-title-md mb-3">با نواکالا</h3>
+<ul class="space-y-2 text-body-md font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors duration-200" href="#">درباره نواکالا</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">تماس با ما</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">فرصت‌های شغلی</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-title-md font-title-md mb-3">خدمات مشتریان</h3>
+<ul class="space-y-2 text-body-md font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors duration-200" href="#">پاسخ به پرسش‌های متداول</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">رویه بازگرداندن کالا</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">حریم خصوصی</a></li>
+</ul>
+</div>
+<div class="space-y-3">
+<h3 class="text-title-md font-title-md">از تخفیف‌ها باخبر شوید</h3>
+<form class="flex gap-2" onsubmit="event.preventDefault(); alert('ایمیل شما با موفقیت ثبت شد!');">
+<input class="flex-1 bg-surface-container-lowest border border-outline-variant rounded-xl px-3 py-2 text-body-md font-body-md focus:ring-2 focus:ring-primary/30 focus:border-primary" placeholder="ایمیل خود را وارد کنید" required="" type="email"/>
+<button class="bg-primary-container hover:bg-primary text-on-primary-container text-label-lg font-label-lg px-4 py-2 rounded-xl transition-colors" type="submit">ثبت</button>
+</form>
+<div class="flex items-center gap-3 pt-2">
+<div class="w-16 h-16 bg-surface-container-lowest rounded-xl border border-outline-variant/50 flex flex-col items-center justify-center text-label-sm font-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary">verified_user</span>
+<span>اینماد</span>
+</div>
+<div class="w-16 h-16 bg-surface-container-lowest rounded-xl border border-outline-variant/50 flex flex-col items-center justify-center text-label-sm font-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary">security</span>
+<span>پرداخت امن</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Copyright -->
+<div class="pt-6 border-t border-outline-variant/50 text-center text-body-sm font-body-sm text-on-surface-variant">
+        تمامی حقوق این وب‌سایت متعلق به فروشگاه آنلاین نواکالا می‌باشد.
+      </div>
+</div>
+</footer>
+<!-- Mobile BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 md:hidden bg-surface-container-lowest shadow-lg">
+<a class="flex flex-col items-center justify-center bg-primary-fixed text-primary rounded-xl px-3 py-1.5 active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-label-sm font-label-sm">خانه</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary px-3 py-1.5 active:scale-95 transition-transform duration-150" href="#categories">
+<span class="material-symbols-outlined">category</span>
+<span class="text-label-sm font-label-sm">دسته‌بندی</span>
+</a>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary px-3 py-1.5 active:scale-95 transition-transform duration-150" id="mobile-cart-btn">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-label-sm font-label-sm">سبد خرید</span>
+</button>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary px-3 py-1.5 active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-label-sm font-label-sm">نواکالا من</span>
+</a>
+</nav>
+<!-- Slide-over Cart Drawer -->
+<div class="hidden fixed inset-0 bg-on-surface/50 z-50 transition-opacity" id="cart-drawer-overlay">
+<div class="fixed top-0 left-0 h-full w-full max-w-md bg-surface-container-lowest shadow-xl flex flex-col justify-between p-6" id="cart-drawer">
+<!-- Drawer Header -->
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/40">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">سبد خرید شما</h2>
+</div>
+<button class="p-1.5 rounded-xl hover:bg-surface-container-low text-on-surface-variant" id="cart-close-btn">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Cart Items -->
+<div class="flex-1 overflow-y-auto py-4 space-y-4" id="cart-items-container">
+<!-- Populated by JS -->
+</div>
+<!-- Drawer Footer -->
+<div class="pt-4 border-t border-outline-variant/40 space-y-4">
+<div class="flex items-center justify-between">
+<span class="text-body-md font-body-md text-on-surface-variant">جمع کل:</span>
+<span class="text-headline-sm font-headline-sm text-primary" id="cart-total">۰ تومان</span>
+</div>
+<button class="w-full bg-primary-container hover:bg-primary text-on-primary-container text-label-lg font-label-lg py-3 rounded-xl transition-colors" onclick="alert('در حال انتقال به درگاه پرداخت...');">
+          تکمیل سفارش و پرداخت
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive Vanilla JS -->
+<script>
+    // Persian Numerals Helper
+    function toPersianDigits(num) {
+      const persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      return num.toString().replace(/\d/g, x => persianDigits[x]);
+    }
+
+    function formatPrice(price) {
+      return toPersianDigits(price.toLocaleString('en-US')) + ' تومان';
+    }
+
+    // Product Data
+    const products = [
+      { id: 1, title: 'گوشی موبایل سامسونگ مدل Galaxy S24 Ultra ظرفیت ۲۵۶ گیگابایت', price: 64500000, oldPrice: 69000000, discount: 7, rating: '۴.۸', reviews: '۱۲۴', category: 'digital', alt: 'Sleek flagship smartphone in titanium gray on a clean white studio background, minimalist commercial product photography.' },
+      { id: 2, title: 'هدفون بی‌سیم اپل مدل AirPods Pro 2nd Generation', price: 11800000, oldPrice: 13200000, discount: 11, rating: '۴.۹', reviews: '۳۱۰', category: 'digital', alt: 'Minimalist white wireless earbuds with charging case on a bright clean surface, crisp e-commerce photography.' },
+      { id: 3, title: 'ساعت هوشمند شیائومی مدل Watch S3 بند سیلیکونی', price: 6200000, oldPrice: 7100000, discount: 13, rating: '۴.۶', reviews: '۸۹', category: 'digital', alt: 'Modern black smartwatch with circular dial on a clean white pedestal, soft studio lighting.' },
+      { id: 4, title: 'اسپرسوساز دلونگی مدل EC685 با بدنه استیل', price: 12400000, oldPrice: 14000000, discount: 11, rating: '۴.۷', reviews: '۲۱۵', category: 'home', alt: 'Sleek stainless steel espresso coffee machine on a white kitchen counter, bright studio lighting.' },
+      { id: 5, title: 'لپ‌تاپ اپل مدل MacBook Air M3 13.6 inch', price: 78900000, oldPrice: 82500000, discount: 4, rating: '۴.۹', reviews: '۶۷', category: 'digital', alt: 'Ultra-thin silver laptop open on a minimalist white desk, clean commercial tech photography.' },
+      { id: 6, title: 'جاروبرقی رباتیک شیائومی مدل S10 Plus', price: 18500000, oldPrice: 21000000, discount: 12, rating: '۴.۵', reviews: '۵۴', category: 'home', alt: 'Modern white robotic vacuum cleaner on a light wooden floor, bright minimalist home photography.' },
+      { id: 7, title: 'سرخ‌کن بدون روغن فیلیپس مدل HD9270 ظرفیت ۶.۲ لیتر', price: 9800000, oldPrice: 11200000, discount: 13, rating: '۴.۸', reviews: '۴۱۲', category: 'home', alt: 'Black digital air fryer appliance on a clean white kitchen surface, commercial product shot.' },
+      { id: 8, title: 'کفش پیاده‌روی مردانه نایکی مدل Revolution 6', price: 4300000, oldPrice: 4900000, discount: 12, rating: '۴.۴', reviews: '۹۸', category: 'fashion', alt: 'Modern athletic running sneaker in black and white on a clean light studio background.' }
+    ];
+
+    // 1. Hero Slider
+    const slidesContainer = document.getElementById('hero-slides');
+    const dots = document.querySelectorAll('#hero-dots button');
+    let currentSlide = 0;
+    const totalSlides = 3;
+
+    function goToSlide(index) {
+      currentSlide = (index + totalSlides) % totalSlides;
+      // In RTL, translateX moves positively to the right
+      slidesContainer.style.transform = `translateX(${currentSlide * 100}%)`;
+      dots.forEach((dot, i) => {
+        if (i === currentSlide) {
+          dot.classList.remove('w-2', 'bg-surface-container-lowest/50');
+          dot.classList.add('w-6', 'bg-surface-container-lowest');
+        } else {
+          dot.classList.remove('w-6', 'bg-surface-container-lowest');
+          dot.classList.add('w-2', 'bg-surface-container-lowest/50');
+        }
+      });
+    }
+
+    document.getElementById('hero-next').addEventListener('click', () => goToSlide(currentSlide + 1));
+    document.getElementById('hero-prev').addEventListener('click', () => goToSlide(currentSlide - 1));
+    dots.forEach(dot => dot.addEventListener('click', () => goToSlide(parseInt(dot.dataset.slide))));
+    setInterval(() => goToSlide(currentSlide + 1), 5000);
+
+    // 2. Live Countdown Timer
+    let totalSeconds = 8 * 3600 + 45 * 60 + 12;
+    setInterval(() => {
+      if (totalSeconds > 0) totalSeconds--;
+      const h = Math.floor(totalSeconds / 3600);
+      const m = Math.floor((totalSeconds % 3600) / 60);
+      const s = totalSeconds % 60;
+      document.getElementById('timer-hours').textContent = toPersianDigits(String(h).padStart(2, '0'));
+      document.getElementById('timer-minutes').textContent = toPersianDigits(String(m).padStart(2, '0'));
+      document.getElementById('timer-seconds').textContent = toPersianDigits(String(s).padStart(2, '0'));
+    }, 1000);
+
+    // 3. Render Special Offers
+    const specialOffersList = document.getElementById('special-offers-list');
+    specialOffersList.innerHTML = products.slice(0, 5).map(p => `
+      <div class="w-48 shrink-0 bg-surface-container-lowest text-on-surface rounded-xl p-3 flex flex-col justify-between gap-2 shadow-sm">
+        <img src="placeholder" data-alt="${p.alt}" class="w-full h-36 object-cover rounded-lg">
+        <h3 class="text-body-sm font-body-sm line-clamp-2 h-10">${p.title}</h3>
+        <div class="flex items-center justify-between pt-1">
+          <span class="bg-primary-container text-on-primary-container text-label-sm font-label-sm px-2 py-0.5 rounded-full">${toPersianDigits(p.discount)}٪</span>
+          <div class="text-left">
+            <div class="text-label-lg font-label-lg text-on-surface">${formatPrice(p.price)}</div>
+            <div class="text-body-sm font-body-sm text-on-surface-variant line-through">${toPersianDigits(p.oldPrice.toLocaleString('en-US'))}</div>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    // 4. Render Popular Products Grid
+    const popularGrid = document.getElementById('popular-products-grid');
+    popularGrid.innerHTML = products.map(p => `
+      <div class="bg-surface-container-lowest rounded-xl p-4 border border-outline-variant/40 hover:shadow-lg transition-shadow flex flex-col justify-between gap-3">
+        <div class="relative">
+          <img src="placeholder" data-alt="${p.alt}" class="w-full h-48 object-cover rounded-lg">
+          <span class="absolute top-2 right-2 bg-primary-container text-on-primary-container text-label-sm font-label-sm px-2 py-0.5 rounded-full">${toPersianDigits(p.discount)}٪</span>
+        </div>
+        <h3 class="text-title-md font-title-md text-on-surface line-clamp-2 h-11">${p.title}</h3>
+        <div class="flex items-center gap-1 text-label-md font-label-md text-on-surface-variant">
+          <span class="material-symbols-outlined text-primary text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span class="text-on-surface">${p.rating}</span>
+          <span>(${p.reviews} دیدگاه)</span>
+        </div>
+        <div class="flex items-center justify-between pt-2 border-t border-outline-variant/30">
+          <div>
+            <div class="text-title-lg font-title-lg text-on-surface">${formatPrice(p.price)}</div>
+            <div class="text-body-sm font-body-sm text-on-surface-variant line-through">${toPersianDigits(p.oldPrice.toLocaleString('en-US'))}</div>
+          </div>
+          <button onclick="addToCart(${p.id})" class="bg-primary-container hover:bg-primary text-on-primary-container text-label-md font-label-md px-3 py-2 rounded-xl transition-colors active:scale-95">
+            افزودن به سبد خرید
+          </button>
+        </div>
+      </div>
+    `).join('');
+
+    // 5. Render Category Carousels
+    function renderMiniCarousel(containerId, items) {
+      document.getElementById(containerId).innerHTML = items.map(p => `
+        <div class="w-48 shrink-0 bg-surface-container-low rounded-xl p-3 flex flex-col justify-between gap-2">
+          <img src="placeholder" data-alt="${p.alt}" class="w-full h-36 object-cover rounded-lg bg-surface-container-lowest">
+          <h3 class="text-body-sm font-body-sm text-on-surface line-clamp-2 h-10">${p.title}</h3>
+          <div class="text-label-lg font-label-lg text-primary text-left">${formatPrice(p.price)}</div>
+        </div>
+      `).join('');
+    }
+    renderMiniCarousel('digital-carousel', products.filter(p => p.category === 'digital'));
+    renderMiniCarousel('home-carousel', products.filter(p => p.category === 'home'));
+
+    // 6. Render Bestsellers 1-12
+    const bestsellersGrid = document.getElementById('bestsellers-grid');
+    const bestsellersList = [...products, ...products.slice(0, 4)];
+    bestsellersGrid.innerHTML = bestsellersList.map((p, idx) => `
+      <div class="flex items-center gap-3 p-2 rounded-xl hover:bg-surface-container-low transition-colors">
+        <img src="placeholder" data-alt="${p.alt}" class="w-16 h-16 object-cover rounded-lg shrink-0">
+        <span class="text-headline-md font-headline-md text-tertiary shrink-0 w-6 text-center">${toPersianDigits(idx + 1)}</span>
+        <div class="min-w-0 flex-1">
+          <h3 class="text-body-sm font-body-sm text-on-surface line-clamp-2">${p.title}</h3>
+          <div class="text-label-md font-label-md text-on-surface-variant mt-1">${formatPrice(p.price)}</div>
+        </div>
+      </div>
+    `).join('');
+
+    // 7. Live Search Suggestions
+    const searchInput = document.getElementById('search-input');
+    const searchDropdown = document.getElementById('search-dropdown');
+    const searchResults = document.getElementById('search-results');
+    const clearSearch = document.getElementById('clear-search');
+
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.trim();
+      if (query.length > 0) {
+        clearSearch.classList.remove('hidden');
+        const matched = products.filter(p => p.title.includes(query));
+        searchResults.innerHTML = matched.length > 0
+          ? matched.map(p => `<li class="p-3 hover:bg-surface-container-low cursor-pointer flex items-center justify-between text-body-sm font-body-sm"><span>${p.title}</span><span class="text-primary font-bold">${formatPrice(p.price)}</span></li>`).join('')
+          : `<li class="p-4 text-center text-body-sm font-body-sm text-on-surface-variant">کالایی یافت نشد</li>`;
+        searchDropdown.classList.remove('hidden');
+      } else {
+        clearSearch.classList.add('hidden');
+        searchDropdown.classList.add('hidden');
+      }
+    });
+
+    clearSearch.addEventListener('click', () => {
+      searchInput.value = '';
+      clearSearch.classList.add('hidden');
+      searchDropdown.classList.add('hidden');
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!searchInput.contains(e.target) && !searchDropdown.contains(e.target)) {
+        searchDropdown.classList.add('hidden');
+      }
+    });
+
+    // 8. Shopping Cart with localStorage
+    let cart = JSON.parse(localStorage.getItem('novakala_cart')) || [];
+
+    function saveCart() {
+      localStorage.setItem('novakala_cart', JSON.stringify(cart));
+      renderCart();
+    }
+
+    window.addToCart = function(productId) {
+      const product = products.find(p => p.id === productId);
+      const existing = cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+      saveCart();
+      openCart();
+    };
+
+    window.updateQty = function(productId, delta) {
+      const item = cart.find(i => i.id === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.id !== productId);
+      }
+      saveCart();
+    };
+
+    function renderCart() {
+      const badge = document.getElementById('cart-badge');
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      if (totalQty > 0) {
+        badge.textContent = toPersianDigits(totalQty);
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+
+      const container = document.getElementById('cart-items-container');
+      const totalEl = document.getElementById('cart-total');
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="flex flex-col items-center justify-center h-48 text-on-surface-variant gap-2">
+            <span class="material-symbols-outlined text-display-lg">shopping_bag</span>
+            <p class="text-body-md font-body-md">سبد خرید شما خالی است</p>
+          </div>
+        `;
+        totalEl.textContent = '۰ تومان';
+        return;
+      }
+
+      let totalPrice = 0;
+      container.innerHTML = cart.map(item => {
+        totalPrice += item.price * item.qty;
+        return `
+          <div class="flex items-center gap-3 p-3 bg-surface-container-low rounded-xl">
+            <img src="placeholder" data-alt="${item.alt}" class="w-16 h-16 object-cover rounded-lg shrink-0">
+            <div class="flex-1 min-w-0">
+              <h4 class="text-body-sm font-body-sm text-on-surface line-clamp-1">${item.title}</h4>
+              <div class="text-label-md font-label-md text-primary mt-1">${formatPrice(item.price)}</div>
+              <div class="flex items-center gap-2 mt-2">
+                <button onclick="updateQty(${item.id}, 1)" class="w-6 h-6 rounded-lg bg-surface-container-lowest border border-outline-variant flex items-center justify-center text-on-surface hover:text-primary">+</button>
+                <span class="text-label-md font-label-md px-1">${toPersianDigits(item.qty)}</span>
+                <button onclick="updateQty(${item.id}, -1)" class="w-6 h-6 rounded-lg bg-surface-container-lowest border border-outline-variant flex items-center justify-center text-on-surface hover:text-primary">-</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      totalEl.textContent = formatPrice(totalPrice);
+    }
+
+    const cartOverlay = document.getElementById('cart-drawer-overlay');
+    function openCart() { cartOverlay.classList.remove('hidden'); }
+    function closeCart() { cartOverlay.classList.add('hidden'); }
+
+    document.getElementById('cart-open-btn').addEventListener('click', openCart);
+    document.getElementById('mobile-cart-btn').addEventListener('click', openCart);
+    document.getElementById('cart-close-btn').addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', (e) => {
+      if (e.target === cartOverlay) closeCart();
+    });
+
+    renderCart();
+  </script>
+</body></html>

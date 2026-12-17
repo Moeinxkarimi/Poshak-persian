@@ -1,0 +1,6 @@
+{
+  "name": "نواکالا | فروشگاه اینترنتی",
+  "description": "فروشگاه اینترنتی نواکالا — خرید آنلاین کالای دیجیتال، لوازم خانگی، مد و پوشاک و سوپرمارکت با ارسال سریع و ضمانت اصالت کالا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

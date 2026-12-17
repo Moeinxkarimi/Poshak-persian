@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f9f9fa;
+  --color-surface: #f9f9fa;
+  --color-surface-dim: #dadadb;
+  --color-surface-bright: #f9f9fa;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f3f4;
+  --color-surface-container: #eeeeef;
+  --color-surface-container-high: #e8e8e9;
+  --color-surface-container-highest: #e2e2e3;
+  --color-surface-variant: #e2e2e3;
+
+  --color-on-surface: #1a1c1d;
+  --color-on-background: #1a1c1d;
+  --color-on-surface-variant: #5b4040;
+  --color-inverse-surface: #2f3132;
+  --color-inverse-on-surface: #f1f1f2;
+
+  --color-primary: #ba042e;
+  --color-primary-container: #de2b43;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #fffbff;
+  --color-primary-fixed: #ffdad9;
+  --color-primary-fixed-dim: #ffb3b3;
+  --color-on-primary-fixed: #400009;
+  --color-on-primary-fixed-variant: #920021;
+  --color-inverse-primary: #ffb3b3;
+  --color-surface-tint: #bd0930;
+
+  --color-secondary: #595b87;
+  --color-secondary-container: #cacbfe;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #525480;
+  --color-secondary-fixed: #e1e0ff;
+  --color-secondary-fixed-dim: #c1c2f5;
+  --color-on-secondary-fixed: #151740;
+  --color-on-secondary-fixed-variant: #41436e;
+
+  --color-tertiary: #006954;
+  --color-tertiary-container: #00846b;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #f5fff9;
+  --color-tertiary-fixed: #87f7d6;
+  --color-tertiary-fixed-dim: #6adaba;
+  --color-on-tertiary-fixed: #002018;
+  --color-on-tertiary-fixed-variant: #005140;
+
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  --color-outline: #906f6f;
+  --color-outline-variant: #e4bdbd;
+
+  --font-sans: "Vazirmatn", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
