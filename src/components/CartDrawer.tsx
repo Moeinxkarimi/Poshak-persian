@@ -36,8 +36,9 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
   const [address, setAddress] = useState('');
   const [postalCode, setPostalCode] = useState('');
   const [paymentMethod, setPaymentMethod] = useState<'online' | 'cod'>('online');
-  const [orderNumber, setOrderNumber] = useState('۱۰۴۲');
-  const [confirmedTotal, setConfirmedTotal] = useState(0);
+  const [orderNumber] = useState('');
+  const [confirmedTotal] = useState(0);
+  const [checkoutNotice, setCheckoutNotice] = useState('');
 
   if (!isOpen) return null;
 
@@ -50,19 +51,14 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
   const qualifiesFreeShipping = subtotal >= freeShippingThreshold || subtotal === 0;
 
   const handleClose = () => {
-    if (step === 'confirmed') {
-      setStep('cart');
-    }
     onClose();
   };
 
   const handleSubmitOrder = (e: React.FormEvent) => {
     e.preventDefault();
-    const randomOrder = Math.floor(1040 + Math.random() * 8900);
-    setOrderNumber(toPersianDigits(randomOrder));
-    setConfirmedTotal(subtotal);
-    onClearCart();
-    setStep('confirmed');
+    setCheckoutNotice(
+      'ثبت سفارش واقعی هنوز به سامانهٔ سفارش و درگاه پرداخت متصل نشده است. هیچ سفارشی ثبت یا پرداختی انجام نشد و اقلام سبد خرید شما محفوظ مانده‌اند.',
+    );
   };
 
   return (
@@ -201,6 +197,12 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 <span className="font-bold text-on-surface">{selectedCity || 'تهران'}</span>
               </div>
 
+              {checkoutNotice && (
+                <div role="alert" className="rounded-xl border border-error/30 bg-error/5 p-3 text-[12px] leading-6 text-error">
+                  {checkoutNotice}
+                </div>
+              )}
+
               <div className="space-y-1.5">
                 <label className="text-[12px] font-semibold text-on-surface-variant block">
                   نام و نام خانوادگی تحویل‌گیرنده
@@ -226,7 +228,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="09123456789"
-                  pattern="09[0-9۰-۹٠-٩]{9}"
+                  pattern="[0۰٠][9۹٩][0-9۰-۹٠-٩]{9}"
                   title="شماره موبایل باید ۱۱ رقم و با ۰۹ شروع شود"
                   className="w-full bg-surface-container-low border border-outline-variant/60 rounded-xl px-3 py-2.5 text-[14px] text-right focus:outline-none focus:ring-2 focus:ring-primary/30"
                 />
