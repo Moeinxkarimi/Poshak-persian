@@ -73,7 +73,7 @@ export const PRODUCTS: Product[] = [
     reviews: '۱۲۴',
     category: 'digital',
     filterCategory: 'mobile',
-    imageSrc: '/src/assets/images/product_smartphone_1797491419688.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}src/assets/images/product_smartphone_1797491419688.jpg`,
     alt: 'گوشی موبایل پرچمدار سامسونگ Galaxy S24 Ultra با بدنه تیتانیوم خاکستری',
     warranty: 'گارانتی ۱۸ ماهه داریا همراه پایتخت',
     colors: [
@@ -103,7 +103,7 @@ export const PRODUCTS: Product[] = [
     reviews: '۳۱۰',
     category: 'digital',
     filterCategory: 'digital',
-    imageSrc: '/src/assets/images/product_earbuds_1797491416706.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}src/assets/images/product_earbuds_1797491416706.jpg`,
     alt: 'هدفون بی‌سیم اپل AirPods Pro نسل دوم به همراه محفظه شارژ سفید',
     warranty: 'گارانتی ۱۲ ماهه شرکتی نواکالا',
     colors: [{ name: 'سفید', hex: '#f4f4f5' }],
@@ -129,7 +129,7 @@ export const PRODUCTS: Product[] = [
     reviews: '۸۹',
     category: 'digital',
     filterCategory: 'digital',
-    imageSrc: '/src/assets/images/product_smartwatch_1797491419945.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}src/assets/images/product_smartwatch_1797491419945.jpg`,
     alt: 'ساعت هوشمند شیائومی Watch S3 با صفحه دایره‌ای مشکی مات و بند سیلیکونی',
     warranty: 'گارانتی ۱۸ ماهه تسکو',
     colors: [
@@ -158,7 +158,7 @@ export const PRODUCTS: Product[] = [
     reviews: '۲۱۵',
     category: 'home',
     filterCategory: 'home',
-    imageSrc: '/src/assets/images/product_espresso_1797491419837.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}src/assets/images/product_espresso_1797491419837.jpg`,
     alt: 'دستگاه اسپرسوساز تمام استیل مدل EC685 روی سطح سنگی روشن',
     warranty: 'گارانتی ۲۴ ماهه نواکالا سرویس',
     colors: [
@@ -366,7 +366,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ctaLabel: 'مشاهده پیشنهادها',
     ctaHref: '#special-offers',
     filterCategory: 'digital',
-    imageSrc: '/src/assets/images/hero_tech_banner_1797491416398.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}src/assets/images/hero_tech_banner_1797491416398.jpg`,
     alt: 'جشنواره بزرگ تکنولوژی نواکالا با گوشی پرچمدار، هدفون بی‌سیم و ساعت هوشمند',
   },
   {
@@ -378,7 +378,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     ctaLabel: 'خرید آنلاین',
     ctaHref: '#home-appliances',
     filterCategory: 'home',
-    imageSrc: '/src/assets/images/hero_kitchen_banner_1797491419626.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}src/assets/images/hero_kitchen_banner_1797491419626.jpg`,
     alt: 'آشپزخانه مدرن با اسپرسوساز استیل و لوازم برقی آشپزخانه',
   },
   {
