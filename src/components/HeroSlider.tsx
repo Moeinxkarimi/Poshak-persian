@@ -14,7 +14,9 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onSelectCategory }) => {
 
   useEffect(() => {
     if (isPaused) return;
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const prefersReducedMotion =
+      typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (prefersReducedMotion) return;
 
     const timer = window.setInterval(() => {
