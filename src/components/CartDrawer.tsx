@@ -14,8 +14,8 @@ interface CartDrawerProps {
   items: CartItem[];
   selectedCity: string;
   onClose: () => void;
-  onUpdateQty: (productId: number, delta: number) => void;
-  onRemoveItem: (productId: number) => void;
+  onUpdateQty: (productId: number, selectedColor: string | undefined, delta: number) => void;
+  onRemoveItem: (productId: number, selectedColor: string | undefined) => void;
   onClearCart: () => void;
 }
 
@@ -135,7 +135,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
 
                   {items.map((item) => (
                     <div
-                      key={item.product.id}
+                      key={`${item.product.id}-${item.selectedColor ?? 'default'}`}
                       className="flex items-center gap-3 p-3 bg-surface-container-low rounded-xl"
                     >
                       <ProductVisual
@@ -159,7 +159,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                             <button
                               type="button"
                               aria-label="افزایش تعداد"
-                              onClick={() => onUpdateQty(item.product.id, 1)}
+                              onClick={() => onUpdateQty(item.product.id, item.selectedColor, 1)}
                               className="w-7 h-7 rounded-lg bg-surface-container-lowest border border-outline-variant flex items-center justify-center text-on-surface hover:text-primary cursor-pointer"
                             >
                               +
@@ -170,7 +170,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                             <button
                               type="button"
                               aria-label="کاهش تعداد"
-                              onClick={() => onUpdateQty(item.product.id, -1)}
+                              onClick={() => onUpdateQty(item.product.id, item.selectedColor, -1)}
                               className="w-7 h-7 rounded-lg bg-surface-container-lowest border border-outline-variant flex items-center justify-center text-on-surface hover:text-primary cursor-pointer"
                             >
                               -
@@ -180,7 +180,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                           <button
                             type="button"
                             aria-label="حذف کالا"
-                            onClick={() => onRemoveItem(item.product.id)}
+                            onClick={() => onRemoveItem(item.product.id, item.selectedColor)}
                             className="text-on-surface-variant hover:text-error p-1 cursor-pointer"
                           >
                             <span className="material-symbols-outlined text-[18px]">delete</span>
@@ -226,6 +226,8 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="09123456789"
+                  pattern="[0-9۰-۹٠-٩]{11}"
+                  title="شماره موبایل باید ۱۱ رقم و با ۰۹ شروع شود"
                   className="w-full bg-surface-container-low border border-outline-variant/60 rounded-xl px-3 py-2.5 text-[14px] text-right focus:outline-none focus:ring-2 focus:ring-primary/30"
                 />
               </div>
@@ -255,6 +257,8 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   value={postalCode}
                   onChange={(e) => setPostalCode(e.target.value)}
                   placeholder="1234567890"
+                  pattern="[0-9۰-۹٠-٩]{10}"
+                  title="کد پستی باید دقیقاً ۱۰ رقم باشد"
                   className="w-full bg-surface-container-low border border-outline-variant/60 rounded-xl px-3 py-2.5 text-[14px] text-right focus:outline-none focus:ring-2 focus:ring-primary/30"
                 />
               </div>
